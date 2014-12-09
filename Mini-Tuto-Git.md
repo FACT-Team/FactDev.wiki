@@ -1,5 +1,3 @@
-# Utilisation basic de Git
-
 Un petit tuto rapidement pour Git.
 C'est vraiment les commandes de base, pour le reste, hop hop hop, on cherche dans la doc :) (vous pouvez toujours me poser des questions ^_^)
 
