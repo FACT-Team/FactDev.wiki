@@ -130,12 +130,12 @@ Je vous ferais p'têtre un wiki sur les types cool en Qt… Mais sinon la doc es
 
 ## Les bonnes pratiques
 
-### `const`
+### Le mot clé `const`
 Dès que vous pouvez… hop un `const`.
 
 Autrement dit : si vous ne modifié jamais un paramètre, un attribut, une variable où que sait-je, on met un const. Ça permet de n'avoir aucune ambiguïté, c'est clair, et quelqu'un qui utilise la méthode sait que le paramètre ne serait pas modifié.
 
-### `void`
+### Le mot clé `void`
 Une méthode ne contenant aucun paramètre *doit* contenir void, c'est comme ça.
 
 ``` C++
