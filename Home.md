@@ -4,3 +4,4 @@ Merci de lire les wikis avant de commencer, histoire que tout le monde soit d'ac
 
 * [Conventions de codage C++](Conventions-de-codage-en-C--)
 * [Mini tuto Git](Mini-Tuto-Git)
+* [Liens intéressants](Good-Links)
