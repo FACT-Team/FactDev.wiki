@@ -1,6 +1,7 @@
 # Conventions de codage en C++
 
 Voici les conventions écritures que nous avons fixé, il faudra les respecter pour que nous ayons un code propre et homogène, de plus elles ont été fixés pour que ce soit le plus simple pour nous (lecture rapide, propreté etc...).
+
 /!\ Elles peuvent encore être modifiées, nous en discuteront.
 
 ## English, of course ! 
@@ -11,6 +12,7 @@ C'est pas compliqué, mais au moins, on se met tous d'accord, et puis voilà :)
 ### Les attributs
 Les attributs doivent toujours commencer avec une minuscule, pour séparer les mots, on les sépare avec une majuscule : utilisation de la Camel Case.
 Les noms de variables claires et explicite, quitte à ce qu'il soit un peu long, on a l'auto complétion que diable! Donc les variables d'une lettre, à bannir! (à part le i dans le cas d'un for, s'il n'est pas réutilisé après le for)
+
 Les attributs seront préfixé par _ afin de pouvoir les reconnaître facilement.
 
 ``` C++
@@ -19,8 +21,7 @@ bool _youLostTheGame;
 ```
 
 ### Les noms de constantes
-Les constantes doivent être tout en majuscule, les différents mots de la constante sont séparés par des underscore (_). Même remarque que pour les attributs,
-choisissez des noms de constante clair, compréhensible par tous, pas seulement par ceux qui sont dans votre tête!
+Les constantes doivent être tout en majuscule, les différents mots de la constante sont séparés par des underscore (_). Même remarque que pour les attributs, choisissez des noms de constante clair, compréhensible par tous, pas seulement par ceux qui sont dans votre tête!
 
 ``` C++
 const int MY_BEAUTIFUL_CONSTANT;
@@ -30,6 +31,7 @@ const QString CONST;
 
 ### Les noms de méthodes
 Les méthodes doivent commencer par une minuscule, et séparer les différents mots par une majuscule(Camel case). 
+
 Les fonctions ne retournant rien (procédures) doivent toujours être à l'infinitif. 
 
 À l'opposé les fonctions retournant quelques choses doivent être au participe passé. 
@@ -119,8 +121,8 @@ int superMethod(void) {
 # Les types
 Pour les types, au maximum, il vaut mieux privilégier les classes de Qt plutôt que les Types C++, autrement dit, on va utiliser les types suivants(c'est facile, ça commence pas un Q :) ) : 
 
-* Primitives : int, double, char, unsigned, bool, …
-* QString, QVariant, QNumber, QDate, QTime, QDateTime
-* Collections : QList<Type>, QSet<Type>, QStack<Type>, QQueue<Type>, QLinkedList<Type>, QVector<Type>, QMap<Type1, Type2> …
+* Primitives : `int`, `double`, `char`, `unsigned`, `bool`, …
+* `QString`, `QVariant`, `QNumber`, `QDate`, `QTime`, `QDateTime`
+* Collections : `QList<Type>`, `QSet<Type>`, `QStack<Type>`, `QQueue<Type>`, `QLinkedList<Type>`, `QVector<Type>`, `QMap<Type1, Type2>` …
 
 Je vous ferais p'têtre un wiki sur les types cool en Qt… Mais sinon la doc est vraiment très bien fait ! Au pire, c'est assez intuitif « je veux une pile… Ça commence par Q. Comment on dit pile ? Stack ? Ah ben QStack. »
