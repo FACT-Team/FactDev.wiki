@@ -119,8 +119,8 @@ $ git merge nom_branche
     status = auto
     branch = auto
 [user]
-    name = Antoine de Roquemaurel
-    email = antoine.roquemaurel@gmail.com
+    name = PrÉNOM NOM
+    email = ADRESSE@MAIL.FR
 [pager]
     diff =
 [alias]
