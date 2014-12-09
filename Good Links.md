@@ -1,4 +1,3 @@
-# Liens cool
 Ici, on va mettre les liens sympas qui sont à noter :)
 
 ## Pour le projet
