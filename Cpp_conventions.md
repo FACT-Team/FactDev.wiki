@@ -2,13 +2,14 @@
 
 Voici les conventions écritures que nous avons fixé, il faudra les respecter pour que nous ayons un code propre et homogène, de plus elles ont été fixés pour que ce soit le plus simple pour nous (lecture rapide, propreté etc...).
 
-/!\ Elles peuvent encore être modifiées, nous en discuteront.
+**/!\ Elles peuvent encore être modifiées, nous en discuteront.**
 
 ## English, of course ! 
 Tout le code, et les commits, doivent être rédigés en Anglais. Soit, les noms de classes, de méthodes, de fichiers, de variables, d'attributs, et même les commentaires ;-)
 C'est pas compliqué, mais au moins, on se met tous d'accord, et puis voilà :)
 
 ## Le nommage
+
 ### Les attributs
 Les attributs doivent toujours commencer avec une minuscule, pour séparer les mots, on les sépare avec une majuscule : utilisation de la Camel Case.
 Les noms de variables claires et explicite, quitte à ce qu'il soit un peu long, on a l'auto complétion que diable! Donc les variables d'une lettre, à bannir! (à part le i dans le cas d'un for, s'il n'est pas réutilisé après le for)
@@ -118,11 +119,28 @@ int superMethod(void) {
 } 
 ```
 
-# Les types
+## Les types
 Pour les types, au maximum, il vaut mieux privilégier les classes de Qt plutôt que les Types C++, autrement dit, on va utiliser les types suivants(c'est facile, ça commence pas un Q :) ) : 
 
 * Primitives : `int`, `double`, `char`, `unsigned`, `bool`, …
 * `QString`, `QVariant`, `QNumber`, `QDate`, `QTime`, `QDateTime`
 * Collections : `QList<Type>`, `QSet<Type>`, `QStack<Type>`, `QQueue<Type>`, `QLinkedList<Type>`, `QVector<Type>`, `QMap<Type1, Type2>` …
 
-Je vous ferais p'têtre un wiki sur les types cool en Qt… Mais sinon la doc est vraiment très bien fait ! Au pire, c'est assez intuitif « je veux une pile… Ça commence par Q. Comment on dit pile ? Stack ? Ah ben QStack. »
+Je vous ferais p'têtre un wiki sur les types cool en Qt… Mais sinon la doc est vraiment très bien fait ! Au pire, c'est assez intuitif « je veux une pile… Ça commence par Q. Comment on dit pile ? Stack ? Ah ben `QStack`. »
+
+## Les bonnes pratiques
+
+### `const`
+Dès que vous pouvez… hop un `const`.
+
+Autrement dit : si vous ne modifié jamais un paramètre, un attribut, une variable où que sait-je, on met un const. Ça permet de n'avoir aucune ambiguïté, c'est clair, et quelqu'un qui utilise la méthode sait que le paramètre ne serait pas modifié.
+
+### `void`
+Une méthode ne contenant aucun paramètre *doit* contenir void, c'est comme ça.
+
+``` C++
+void aSuperMethod(void);
+```
+
+### Longueur du code
+Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéder 60 lignes, un fichier doit être assez court… Mais ça on verra sur le moment ;-)
