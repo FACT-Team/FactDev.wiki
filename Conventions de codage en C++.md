@@ -1,5 +1,3 @@
-# Conventions de codage en C++
-
 Voici les conventions écritures que nous avons fixé, il faudra les respecter pour que nous ayons un code propre et homogène, de plus elles ont été fixés pour que ce soit le plus simple pour nous (lecture rapide, propreté etc...).
 
 **/!\ Elles peuvent encore être modifiées, nous en discuteront.**
