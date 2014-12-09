@@ -103,3 +103,35 @@ $ git checkout branch_name
 ``` Sh
 $ git merge nom_branche
 ```
+
+## Ressources
+* Dans l'idéal, j'aimerai bien qu'on arrive à mettre ça en place : http://nvie.com/posts/a-successful-git-branching-model/ Mais bon, ça dépendra de vous… :p
+* http://nvie.com/posts/a-successful-git-branching-model/
+* http://openclassrooms.com/courses/gerez-vos-codes-source-avec-git
+* https://try.github.io/levels/1/challenges/1 (juste parce que c'est fun)
+* http://www.vogella.com/tutorials/Git/article.html
+* http://rogerdudler.github.io/git-guide/
+
+## Configuration file
+``` gitconfig
+[color]
+    diff = auto
+    status = auto
+    branch = auto
+[user]
+    name = Antoine de Roquemaurel
+    email = antoine.roquemaurel@gmail.com
+[pager]
+    diff =
+[alias]
+    st = status
+    lg = log --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+
+[color "status"]
+    added = green
+    changed = yellow
+    untracked = cyan
+
+[push]
+    default = matching
+```
