@@ -1,24 +1,25 @@
-# CLIENT
-## Nouveau
+# Fonctionnalités
+## CLIENT
+### Nouveau
 * Nom
 * Prenom
 * Adresse
 * email
 * Tel
-## Editer
+### Editer
 * modifier
 * Supprimer
 
-# DEVIS
-## Nouveau
-## LaTeX (docx)
-## Editer
-## Convertir en facture
+## DEVIS
+### Nouveau
+### LaTeX (docx)
+### Editer
+### Convertir en facture
 
-# FACTURE
-## Nouveau
-## Pdf = LaTeX (docx?)
-## Editer
-## envoi par e-mail
-## Recherche
-## Tags
+## FACTURE
+### Nouveau
+### Pdf = LaTeX (docx?)
+### Editer
+### envoi par e-mail
+### Recherche
+### Tags
