@@ -1,25 +1,27 @@
+Les fonctionnalités qui vont être développés pour le logiciel.
+
 # Fonctionnalités
-## CLIENT
-### Nouveau
-* Nom
-* Prenom
-* Adresse
-* email
-* Tel
-### Editer
-* modifier
-* Supprimer
+## Partie client
+* Créer un nouveau client
+    * Nom
+    * Prenom
+    * Adresse
+    * email
+    * Tel
+* Editer un client
+    * modifier les informations
+* Supprimer un client
+    * Problème si client lié à devis ou factures ? À éviter.
 
-## DEVIS
-### Nouveau
-### LaTeX (docx)
-### Editer
-### Convertir en facture
+## Partie Devis & Factures
+* Créer un nouveau devis
+* Créer une nouvelle facture
+* Générer le devis ou la facture en LaTeX
+* Modifier les informations d'un devis ou d'une facture
+* Convertir un devis directement en facture
+    * Possibilité de changer certaines informations, en rajouter, en supprimer, … Juste partir d'une base
 
-## FACTURE
-### Nouveau
-### Pdf = LaTeX (docx?)
-### Editer
-### envoi par e-mail
-### Recherche
-### Tags
+## Partie annexes
+* Recherche
+    * Rechercher un client, un devis, une facture, … Utilisation de tags ? 
+    * Envoyer un document par e-mail : Facture, Devis, infos clients ? 
