@@ -1,7 +1,7 @@
 Les icônes qui seront nécessaire à notre projet !
 Nous pourrions partir sur un code couleur : vert pour les factures (c'est chouette, ce sont des sous qui vont arriver) et bleu(?) pour les devis
 
-* Nouvelle devis 
+* Nouveau devis 
 * Nouvelle facture
 * Nouveau client
 * Recherche
