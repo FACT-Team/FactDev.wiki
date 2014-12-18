@@ -1,6 +1,16 @@
 Les fonctionnalités qui vont être développés pour le logiciel.
 
 # Fonctionnalités
+## Partie utiliateur
+* Renseigner les données qui seront ensuite utilisées dans les devis/factures
+    * Numéro SIRET
+    * Nom
+    * Prénom
+    * Nom organisation (facultatif)
+    * Adresse complète
+    * Mail
+    * Téléphone
+
 ## Partie client
 * Créer un nouveau client
     * Nom
