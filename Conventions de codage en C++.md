@@ -142,3 +142,17 @@ void aSuperMethod(void);
 
 ### Longueur du code
 Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéder 60 lignes, un fichier doit être assez court… Mais ça on verra sur le moment ;-)
+
+## Conventions des composants graphiques
+| Element  | Préfix |
+|----------|--------|
+| Combo    | cb  |
+| Menus    | mn  |
+| LineEdit | le  |
+| Buttons  | btn |
+| Table    | tbl |
+| Label    | lb  |
+| TextEdit | te  |
+| Tree     | tr  |
+| Dock     | dck |
+| Checkbox | chk |
