@@ -156,3 +156,4 @@ Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéd
 | Tree     | tr  |
 | Dock     | dck |
 | Checkbox | chk |
+| WIdget   | wdg |
