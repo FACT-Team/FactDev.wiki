@@ -157,3 +157,30 @@ Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéd
 | Dock     | dck |
 | Checkbox | chk |
 | WIdget   | wdg |
+
+
+## Conventions de documentation
+### Pour une classe
+``` C++
+/**
+ * @author Nom de(s) la personne ayant programmé la classe sous la forme: Prénom Nom
+ * @brief The MaClass class (généré automatiquement) Role de la classe 
+ */
+```
+### Pour un attribut ou une méthode
+``` C++
+/**
+ * @brief MaClass::maMethode Ce que fait la méthode
+ * @see [optionnelle] Si cela fait référence à une autre méthode/classe/objet alors on écrit le nom de cette
+ * méthode/classe/objet
+ * @param parametre1 Brève description du paramètre attendu et de ce qu'il représente 
+ * @param parametre2 ...
+ * @param parametreN ...
+ * @return ce qui est retourné
+ */
+```
+### Remarques
+On peut utiliser les balises HTML pour la documentation. Par exemple, dans @brief si on a une méthode addCustomer(int id), sa description pourrait être "Ajoute un nouveau client possédant l'identifiant <i>id</i>". On utilisera alors comme convention:
+    - Pour un parametre "pParam" passé en parametre: <i>pParam</i>
+    - Pour le nom d'une classe "MaClass": <b>MaClass</b>
+Attention: éviter les accents dans la documentation (Par exemple, ça sera @author Cedric Rohaut et non Cédric Rohaut)
