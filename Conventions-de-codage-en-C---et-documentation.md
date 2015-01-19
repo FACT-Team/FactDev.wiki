@@ -183,7 +183,8 @@ Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéd
 On peut utiliser les balises HTML pour la documentation. Par exemple, dans @brief si on a une méthode addCustomer(int id), sa description pourrait être: 
 ``` C++
 /**
- * @brief Customer::addCustomer Ajoute un nouveau client possédant l'identifiant <i>id</i>". 
+ * @brief Customer::addCustomer Ajoute un nouveau client 
+ *  possédant l'identifiant <i>id</i>". 
  */
 ```
 On utilisera alors comme convention:
