@@ -180,7 +180,23 @@ Une ligne ne doit pas excéder 100 charactères, une méthode ne doit pas excéd
  */
 ```
 ### Remarques
-On peut utiliser les balises HTML pour la documentation. Par exemple, dans @brief si on a une méthode addCustomer(int id), sa description pourrait être "Ajoute un nouveau client possédant l'identifiant <i>id</i>". On utilisera alors comme convention:
-    - Pour un parametre "pParam" passé en parametre: <i>pParam</i>
-    - Pour le nom d'une classe "MaClass": <b>MaClass</b>
+On peut utiliser les balises HTML pour la documentation. Par exemple, dans @brief si on a une méthode addCustomer(int id), sa description pourrait être: 
+``` C++
+/**
+ * @brief Customer::addCustomer Ajoute un nouveau client possédant l'identifiant <i>id</i>". 
+ */
+```
+On utilisera alors comme convention:
+    - Pour un parametre "pParam" passé en parametre: 
+``` C++
+/**
+ * ... <i>pParam</i>
+ */
+```
+    - Pour le nom d'une classe "MaClass":
+``` C++
+/**
+ * ...<b>MaClass</b>
+ */
+``` 
 Attention: éviter les accents dans la documentation (Par exemple, ça sera @author Cedric Rohaut et non Cédric Rohaut)
