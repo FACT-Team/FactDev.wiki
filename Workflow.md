@@ -74,6 +74,8 @@ Ensuite, ça permet de facilement intégrer le boulot dans une branche master, q
 
 Pour le moment, seul aroquemaurel s'occupera de l'intégration… Prochainement tout le monde pourrait s'y coller, mais idéalement, ça ne doit pas être la même personne qui à développé que celle qui intègre.
 
+Une issue sera fermée au moment de l'intégration : donc pour ce sprint, ça sera toujours moi qui ferme une issue =)
+
 ## Au boulot !
 BOn, ben maintenant, vous êtes fin prêt, on peut bosser ! 
 
